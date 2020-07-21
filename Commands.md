@@ -1,6 +1,6 @@
 List of available commands and some explanation
 | Command | Description |
-| --- | --- |
+| ----------------- | --- |
 | /dkp ? | Lists all available commands |
 | /dkp | Opens Main GUI |
 | /dkp timer | Starts a raid timer (Officers Only) IE: /dkp timer 120 Pizza Break! |
