@@ -35,14 +35,6 @@ CommunityDKP Discord Server: https://discord.gg/dXXK4vH
 CommunityDKP is a community-driven collaboration born from the original MonolithDKP. It has also been completely overhauled and changed to support multiple teams, guilds, characters, and accounts. 
 Forked from: https://www.curseforge.com/wow/addons/monolith-dkp
   
-## Commands  
-	/dkp ?  	- Lists all available commands  
-	/dkp 		- Opens Main GUI  
-	/dkp timer	- Starts a raid timer (Officers Only) IE: /dkp timer 120 Pizza Break!  
-	/dkp reset 	- Resets GUI position  
-	/dkp export - Exports all entries to HTML (To avoid crashing this will only export the most recent 200 loot history items and 200 DKP history items)  
-	/dkp bid 	- Opens Bid Window. If you include an item link (/dkp bid [item link]) it will include that item for bid information.  
-  
 ## Recommendations  
 	- Due to the volatile nature of WoW Addons and saved variables, it's recommended you back up your SavedVariables file located at "WTF\Accounts\ACCOUNT_NAME\SavedVariables\CommunityDKP.lua" at the end of every raid week to ensure all data
 	  isn't lost due to somehow losing your WTF folder.  
