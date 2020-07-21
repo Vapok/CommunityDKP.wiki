@@ -1,4 +1,5 @@
-## Commands  
+List of available command and some explanation
+
 	/dkp ?  	   - Lists all available commands  
 	/dkp 		   - Opens Main GUI  
 	/dkp timer	   - Starts a raid timer (Officers Only) IE: /dkp timer 120 Pizza Break!  
