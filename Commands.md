@@ -1,4 +1,4 @@
-List of available command and some explanation
+List of available commands and some explanation
 
 	/dkp ?  	   - Lists all available commands  
 	/dkp 		   - Opens Main GUI  
