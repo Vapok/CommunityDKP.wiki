@@ -4,7 +4,7 @@ CommunityDKP is the leading DKP Management Tool supporting a number of different
 
 CommunityDKP Discord Server: https://discord.gg/dXXK4vH
 
-Quick navigation
+## Quick navigation
 
 | Installation  | Commands |
 | ------------- | ------------- |
