@@ -1,4 +1,3 @@
-# Installation Notes
 **To Upgrade from MonolithDKP 2.1.2 or higher AUTOMATICALLY:**
  - Follow prompts for migrating MonolithDKP settings to CommunityDKP
  - Once done, unload MonolithDKP.
