@@ -8,10 +8,39 @@ CommunityDKP Discord Server: https://discord.gg/dXXK4vH
 
 ## Quick navigation
 
-| Installation                                                                        | Commands                                                                | Features                                                        |
-| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------- |
-| ![Cog icon](https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/installation.svg)                                              | ![Terminal icon](https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/commands.svg)                                 | ![Cog icon](https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/features.svg)                              |
-| [Installation Notes](https://github.com/Vapok/CommunityDKP/wiki/Installation-Notes) | [List of commands](https://github.com/Vapok/CommunityDKP/wiki/Commands) | [Features](https://github.com/Vapok/CommunityDKP/wiki/Features) |
+<table>
+  <thead>
+    <tr>
+      <th style="width:64px;text-align:center">Installation</th>
+      <th style="width:64px;text-align:center">Commands</th>
+      <th style="width:64px;text-align:center">Features</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center">
+        <img src="https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/installation.svg">
+      </td>
+      <td style="text-align:center">
+        <img src="https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/commands.svg">
+      </td>
+      <td style="text-align:center">
+        <img src="https://raw.githubusercontent.com/wiki/Vapok/CommunityDKP/images/features.svg">
+      </td>
+    </tr>
+    <tr>
+      <td style="text-align:center">
+        <a href="https://github.com/Vapok/CommunityDKP/wiki/Installation-Notes">Installation Notes</a>
+      </td>
+      <td style="text-align:center">
+        <a href="https://github.com/Vapok/CommunityDKP/wiki/Commands">List of commands</a>
+      </td>
+      <td style="text-align:center">
+        <a href="https://github.com/Vapok/CommunityDKP/wiki/Features">Features</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 CommunityDKP is a community-driven collaboration born from the original MonolithDKP. It has also been completely overhauled and changed to support multiple teams, guilds, characters, and accounts.
 Forked from: https://www.curseforge.com/wow/addons/monolith-dkp
