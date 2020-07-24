@@ -9,7 +9,7 @@
    - Disenchant Functionality. It provides a button to track disenchants off the Bid Window.
    - Bid Timer displaying what is currently up for bid as well as the minimum bid price.
    - Raid Timer. Allowing for automatic distribution of DKP points over a set interval of time as the raid progresses.
-   - [Auto Award on Boss Kill](https://github.com/Vapok/CommunityDKP/wiki/features/auto-award.md)
+   - [Auto Award DKP](https://github.com/Vapok/CommunityDKP/wiki/auto-award.md)
  
 **Officer Only Features:**
    - Bid window (opened by SHIFT+ALT clicking an item in the loot window or by typing /dkp bid [item link]) that starts bidding, collects all bids submitted and awards the item. NOTE: Shift+Alt clicking an item only works if the item is in one of the first 4 slots of the loot window due to restrictions at the moment. If the item you wish to bid on isn't on the first page, either loot all items on that first page, close, and reopen the window. Or simply use /dkp bid [item link] .
